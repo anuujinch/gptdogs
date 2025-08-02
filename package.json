@@ -1,0 +1,32 @@
+{
+  "name": "gptdogs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anuujinch/gptdogs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anuujinch/gptdogs/issues"
+  },
+  "homepage": "https://github.com/anuujinch/gptdogs#readme",
+  "description": "",
+  "dependencies": {
+    "@expo/metro-runtime": "~5.0.4",
+    "@react-native/metro-config": "^0.80.0",
+    "expo": "^53.0.20",
+    "metro": "^0.81.0",
+    "react-dom": "^19.0.0",
+    "react-native-web": "^0.20.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.9",
+    "typescript": "~5.8.3"
+  }
+}
