@@ -1,6 +1,9 @@
-import { Stack } from 'expo-router';
+import { Stack, useRouter } from 'expo-router';
+import { Button } from 'react-native';
 
 export default function RootLayout() {
+
+  const router = useRouter();
   return (
     <Stack>
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
@@ -25,6 +28,18 @@ export default function RootLayout() {
           headerShown: false 
         }} 
       />
+
+      <Stack.Screen
+        name="index"
+        options={{
+          headerRight: () => (
+            <Button title="Dogs" onPress={() => router.push('/dogs')} />
+          ),
+        }}
+      />
+
     </Stack>
+
+    
   );
 }
